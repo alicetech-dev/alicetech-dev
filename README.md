@@ -16,6 +16,7 @@ Currently, I am expanding my academic background towards **Informatics Engineeri
 * **OS:** Linux (Debian, Kali) 🐧
 * **Languages:** Python, Bash, C/C++
 * **AI/ML:** LLMs, LangChain, Vector Databases, RAG
+* **AI models:** **Grok (xAI API)** for real-time dialogue in my voice agents ([blackrose-agent](https://github.com/alicetech-dev/blackrose-agent), [truck-copilot](https://github.com/alicetech-dev/truck-copilot)) and as my design partner for visuals; Claude and local models (llama.cpp) for coding and offline work
 * **Security:** Metasploit, Nmap, Burp Suite
 
 ---
