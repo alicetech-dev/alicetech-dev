@@ -7,7 +7,8 @@
 <img src="https://img.shields.io/badge/status-online-39ff88?style=flat-square&labelColor=07040f" alt="status online" />
 <img src="https://img.shields.io/badge/based_in-Chile-ff2bd6?style=flat-square&labelColor=07040f" alt="based in Chile" />
 <img src="https://img.shields.io/badge/runs_on-Linux-22e5ff?style=flat-square&logo=linux&logoColor=22e5ff&labelColor=07040f" alt="runs on Linux" />
-<img src="https://img.shields.io/badge/GPU-6_GB_and_proud-8b5cf6?style=flat-square&labelColor=07040f" alt="6 GB GPU" />
+<img src="https://img.shields.io/badge/local-RTX_4050_6_GB-8b5cf6?style=flat-square&logo=nvidia&logoColor=39ff88&labelColor=07040f" alt="Local GPU RTX 4050 6 GB" />
+<img src="https://img.shields.io/badge/cloud-A100_(Colab)-ffd23f?style=flat-square&logo=googlecolab&logoColor=ffd23f&labelColor=07040f" alt="Cloud GPU A100 on Colab" />
 
 </div>
 
@@ -49,6 +50,7 @@ The name comes from the hacker side of the internet: terminals, neon, retro tech
 - **Offensive security:** Kali, CTFs, on the eJPTv2 → OSCP path; AI security and red teaming
 - **Reverse engineering:** game archive formats, compression and telemetry SDKs
 - **Local-first AI:** getting LLMs, voice and image models to run well on a 6 GB laptop GPU
+- **Big-model lab:** an **NVIDIA A100** on Google Colab (~200 compute units a month) for 35B-class LLMs, XTTS, Whisper and ComfyUI when 6 GB is not enough
 
 ---
 
