@@ -98,9 +98,6 @@ ES  Crear software, IA y agentes que corran en tu propia m√°quina, y estudiar c√
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=alicetech-dev&show_icons=true&hide_border=true&bg_color=07040f&title_color=ff2bd6&icon_color=22e5ff&text_color=d9ccff&ring_color=8b5cf6" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alicetech-dev&layout=compact&hide_border=true&bg_color=07040f&title_color=ff2bd6&text_color=d9ccff" height="150" alt="Top languages" />
-
 <img src="assets/footer.svg" width="100%" alt="Blackrose Corporation" />
 
 </div>
